@@ -1,0 +1,7 @@
+venv/
+runs/
+designs/*/runs/
+.DS_Store
+*.log
+*.vcd
+*.fsdb
